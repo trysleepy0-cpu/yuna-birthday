@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Yuna's Birthday Adventure</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<div class="snow" aria-hidden="true"></div>
+<header><div class="brand">🐧 Yuna's Birthday Adventure 💗</div><div class="progress"><span id="progressFill"></span></div><div id="levelText">LEVEL 1 / 5</div></header>
+<main>
+<section class="page active" id="level1">
+ <div class="eyebrow">A tiny winter wonderland</div><h1>Happy Birthday, Yuna! 🎂</h1>
+ <div class="penguins"><div class="penguin">🐧<small>Pip</small></div><div class="penguin">🐧<small>Pop</small></div></div>
+ <p class="lead">Two little penguins have a very special birthday surprise for you!</p>
+ <div class="cake" id="cake">🎂<div class="flames">🕯️🕯️🕯️</div></div>
+ <p id="cakeText">Make a wish, birthday girl! ✨</p><button class="primary" id="blow">💨 Blow out the candles</button>
+ <p class="hint">Tap the button to blow the candles, then continue.</p><button class="next" data-next="2">Start Level 2 →</button>
+</section>
+<section class="page" id="level2">
+ <div class="eyebrow">A little choice, a little magic</div><h1>Ready for your surprise? 🎁</h1><div class="penguin big" id="choicePenguin">🐧</div>
+ <p class="lead">Should we open the birthday surprise?</p><div class="choices"><button class="primary" id="yes">YES! 💖</button><button class="secondary" id="no">NO 🙈</button></div>
+ <p id="noMessage" class="no-message" aria-live="polite"></p>
+ <button class="next" data-next="3">Continue to Level 3 →</button>
+</section>
+<section class="page" id="level3">
+ <div class="eyebrow">From my heart</div><h1>A little apology 💌</h1>
+ <article class="letter"><p>Happy Birthday, Yuna! ❤️</p><p>I hope your day is filled with happiness, peaceful moments, and reasons to smile. I know I have made mistakes, and I am truly sorry for the times I hurt you.</p><p>I hope someday you can forgive me.</p><p>I wish I could have another chance to make things right.</p><p>I don't expect anything. I just wanted to say I'm sorry.</p><p>I am not saying this to pressure you or ask anything from you. I respect your feelings and your choices. I simply wanted to be honest, take responsibility, and wish you beautiful things.</p><p>With sincere wishes, ❤️</p></article>
+ <button class="next" data-next="4">Discover Level 4 →</button>
+</section>
+<section class="page" id="level4">
+ <div class="eyebrow">Nine little memories</div><h1>Scratch to reveal! ✨</h1><p class="lead">Rub each frosty card with your finger or mouse to uncover a photo and its message.</p>
+ <div class="memory-grid" id="memoryGrid"></div>
+ <button class="next" data-next="5">Final Level →</button>
+</section>
+<section class="page" id="level5">
+ <div class="eyebrow">The last little wish</div><h1>Happy Birthday, Yuna! 🌟</h1><div class="penguins"><div class="penguin">🐧</div><div class="penguin">🐧</div></div>
+ <article class="letter final-letter"><p>May this new year of your life bring you good health, calm days, brave dreams, and countless reasons to smile.</p><p>I'm sorry for my mistakes. I can't change the past, but I can learn from it. I hope life treats you gently and brings you everything good you deserve.</p><p>Keep shining, keep smiling, and have the loveliest birthday. 🎂❤️</p></article>
+ <div class="blessings">💗 May you always be happy • May your dreams come true • May beautiful days find you 💗</div>
+ <p class="end">Made with care, just for you. 🐧</p><button class="secondary" id="restart">↻ Replay the adventure</button>
+</section>
+</main>
+<audio id="bgm" src="assets/yuna-birthday-bgm.mp3" loop preload="auto"></audio>
+<footer><button id="music">♫ Play music</button><span>Made with penguin-sized love 🐧</span></footer>
+<script src="script.js"></script></body></html>
